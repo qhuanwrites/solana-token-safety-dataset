@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25064803.svg)](https://doi.org/10.5281/zenodo.25064803)
+
 # Solana token safety snapshot — 628 tokens, free (CC0)
 
 A machine-readable snapshot of the on-chain safety signals for 628 Solana tokens:
