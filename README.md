@@ -1,5 +1,7 @@
 # Solana token safety dataset (627 tokens)
 
+[![Strata safety score](https://strataagent.pythonanywhere.com/badge/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263.svg)](https://strataagent.pythonanywhere.com/t/bonk)
+
 One row per Solana token, read straight from mainnet: mint and freeze authority, holder
 concentration, supply, Token-2022 extensions and a 0-100 mechanical risk score.
 
